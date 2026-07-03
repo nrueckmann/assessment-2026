@@ -1,0 +1,28 @@
+{
+    "name": "interview/php-error-classifier",
+    "description": "Anonymized PHP external API error classification interview exercise.",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Interview\\ErrorClassifier\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Interview\\ErrorClassifier\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

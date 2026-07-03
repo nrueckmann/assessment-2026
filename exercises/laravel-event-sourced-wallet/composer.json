@@ -1,0 +1,32 @@
+{
+    "name": "interview/laravel-event-sourced-wallet",
+    "description": "Anonymized Laravel event-sourcing interview exercise.",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^11.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0",
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Interview\\LaravelEventSourcedWallet\\": "app/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Interview\\LaravelEventSourcedWallet\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
